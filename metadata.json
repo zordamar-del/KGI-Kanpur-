@@ -1,0 +1,6 @@
+{
+  "name": "KGI Kanpur",
+  "description": "Official campus portal for Krishna Group of Institutions, Kanpur — quick access to notices, courses, events, and campus contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
